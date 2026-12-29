@@ -1,11 +1,11 @@
 {
-  "pub_date": "2026-10-23T20:51:46Z",
+  "version": "1.2.6",
   "notes": "",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/Midwest-Diesel/shipping-list/releases/download/v1.2.2/Shipping-List_1.2.2_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXQxaWtWaFNYeHhDU00rekUydU5sRXBtUHE1UTh1NjF5Q2EvTThrakgvQkhlTi9ycndQQ09NN0RtUFlldGZhUktJb2hXZnBlUnM1Qm1VOS9uTTZRMVZQMHM5RmFpK1F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNzg4NzAxCWZpbGU6U2hpcHBpbmctTGlzdF8xLjIuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjIKNkpvOHE5UXpsREt2a2M1eEN1eWJ6aElBMXozRUFhZHN0Yng0NVM0VlBzcXlTMkpQZngyZVR3U2NyOEhLSEhHQUNHZy9PbTY3bU9NeVpnWC9ZOG14Qmc9PQo="
+      "url": "https://github.com/Midwest-Diesel/shipping-list/releases/download/v1.2.6/Shipping-List_1.2.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYXQxaWtWaFNYeDliSzkwRW91MDkwa1ZQQjR5bjZ6UXB4TzZPeDltaG9wMDVNaHBZVkpyVHlpQ1BodXgwNHVWd3JBZTMwN2NVTUU1NUMva0FLQ01XSUVDSGR2Y0JRTmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTg0NDUwCWZpbGU6U2hpcHBpbmctTGlzdF8xLjIuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4yLjYKZFNmTW4wNkw4Tjl6Rk1wMUplQ1dCSm5FR1EvNHVhU3ZmN0tMY2x3QllObWJ1SDhLUU5iQW9Dd0RHcFhTa1ZQVFZjcEF3VUF4cFBaeFBteWx4V0JDQ1E9PQo="
     }
   },
-  "version": "1.2.2"
+  "pub_date": "2026-12-29T22:47:43Z"
 }
